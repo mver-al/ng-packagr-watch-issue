@@ -7,6 +7,5 @@ import { Component, input, Input } from '@angular/core';
   styles: ``,
 })
 export class MyLib {
-  @Input()
-  x = 5;
+  x = input(5);
 }
